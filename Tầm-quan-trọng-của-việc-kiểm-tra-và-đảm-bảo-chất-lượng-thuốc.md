@@ -56,9 +56,9 @@ Cơ sở kinh doanh thuốc (cơ sở đăng ký thuốc, cơ sở nhập khẩu
 
 ![tuyển sinh cao đẳng y dược hà nội](http://truongcaodangyduochanoi.edu.vn/wp-content/uploads/2016/11/truong-cao-dang-y-duoc-pasteur-thai-thinh.png)
 
-**Địa chỉ học Cao đẳng Y Dược đạt chuẩn Bộ Y tế tại Hà Nội**
+**Địa chỉ học [Cao đẳng Y](http://truongcaodangyduochanoi.edu.vn/cao-dang-y-ha-noi) Dược đạt chuẩn Bộ Y tế tại Hà Nội**
 
-Nếu như yêu thích công việc của một người Dược sĩ, bạn có thể nộp hồ sơ tại các Trường cao đẳng dược hà nội hoặc trong cả nước. Một trong số những trường có uy tín về đào tạo và được Bộ Y tế cũng như Bộ Giáo Dục đánh giá cao đó chính là Trường Cao đẳng Y Dược Pasteur Hà Nội, tại đây bạn sẽ được trau dồi kinh nghiệm và những kỹ năng cần thiết của một người Dược sĩ. Mọi chi tiết các bạn liên hệ theo thông tin sau :
+Nếu như yêu thích công việc của một người Dược sĩ, bạn có thể nộp hồ sơ tại các Trường [cao đẳng dược hà nội](http://truongcaodangyduochanoi.edu.vn/) hoặc trong cả nước. Một trong số những trường có uy tín về đào tạo và được Bộ Y tế cũng như Bộ Giáo Dục đánh giá cao đó chính là Trường Cao đẳng Y Dược Pasteur Hà Nội, tại đây bạn sẽ được trau dồi kinh nghiệm và những kỹ năng cần thiết của một người Dược sĩ. Mọi chi tiết các bạn liên hệ theo thông tin sau :
 
 **Trường Cao đẳng Y Dược Pasteur Hà Nội**
 
